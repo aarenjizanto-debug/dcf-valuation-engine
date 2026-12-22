@@ -1,0 +1,44 @@
+statement,line_item,2022-12-31,2023-12-31,2024-12-31,2025-12-31
+IS,Total Revenue,18400,20150,22310,24480
+IS,Cost Of Revenue,10525,11445,12516,13611
+IS,Gross Profit,7875,8705,9794,10869
+IS,Selling General And Administration,3091,3345,3659,3990
+IS,Research And Development,902,1008,1138,1273
+IS,Operating Income,3882,4352,4997,5606
+IS,Interest Expense,262,271,277,281
+IS,Interest Income,34,58,79,88
+IS,Pretax Income,3642,4147,4784,5419
+IS,Tax Provision,805,900,1072,1187
+IS,Net Income,2837,3247,3712,4232
+BS,Cash Cash Equivalents And Short Term Investments,2450,3360,3966,5085
+BS,Accounts Receivable,2924,3147,3606,3890
+BS,Inventory,2249,2352,2537,2722
+BS,Current Assets,8313,9594,10899,12547
+BS,Net PPE,6100,6302,6547,6816
+BS,Total Assets,26313,27976,29706,31773
+BS,Accounts Payable,1759,1944,2057,2312
+BS,Current Debt And Capital Lease Obligation,550,600,640,680
+BS,Current Liabilities,4359,4754,5087,5552
+BS,Long Term Debt And Capital Lease Obligation,5600,5500,5450,5400
+BS,Total Liabilities Net Minority Interest,11939,12284,12612,13062
+BS,Minority Interest,210,222,236,248
+BS,Retained Earnings,8200,10375,12862,15697
+BS,Stockholders Equity,14164,15470,16858,18463
+CF,Depreciation And Amortization,754,846,937,1053
+CF,Stock Based Compensation,166,181,201,220
+CF,Change In Working Capital,-190,-26,-406,-104
+CF,Operating Cash Flow,3592,4310,4503,5448
+CF,Capital Expenditure,-902,-1048,-1182,-1322
+CF,Net Issuance Payments Of Debt,-50,-50,-10,-10
+CF,Cash Dividends Paid,-880,-1072,-1225,-1397
+CF,Net Common Stock Issuance,-760,-1050,-1300,-1450
+CF,Changes In Cash,310,910,606,1119
+MARKET,Name,,,,Meridian Industrial Technologies (fictional)
+MARKET,Currency,,,,USD
+MARKET,Sector,,,,Industrials
+MARKET,Price,,,,168.5
+MARKET,Diluted Shares,,,,412
+MARKET,Beta,,,,1.08
+MARKET,Preferred Stock,,,,0
+MARKET,52 Week Low,,,,131.2
+MARKET,52 Week High,,,,186.75
